@@ -8,6 +8,6 @@
     ] }
   ],
   "rewrites": [
-    { "source": "/:path*", "destination": "https://onyx-faith-path-go.base44.app/:path*" }
+    { "source": "/", "destination": "https://onyx-faith-path-go.base44.app/" },{ "source": "/:path*", "destination": "https://onyx-faith-path-go.base44.app/:path*" }
   ]
 }
